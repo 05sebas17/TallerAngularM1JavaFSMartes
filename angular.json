@@ -3,11 +3,11 @@
   "version": 1,
   "cli": {
     "packageManager": "npm",
-    "analytics": "94f24ec8-8da6-4c35-945f-7b4084386f6e"
+    "analytics": false
   },
   "newProjectRoot": "projects",
   "projects": {
-    "huella-amiga": {
+    "tarima-web": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -60,10 +60,10 @@
           },
           "configurations": {
             "production": {
-              "buildTarget": "huella-amiga:build:production"
+              "buildTarget": "tarima-web:build:production"
             },
             "development": {
-              "buildTarget": "huella-amiga:build:development"
+              "buildTarget": "tarima-web:build:development"
             }
           },
           "defaultConfiguration": "development"

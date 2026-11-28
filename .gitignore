@@ -43,11 +43,6 @@ __screenshots__/
 .DS_Store
 Thumbs.db
 
-# Taller calificable
-resultado.json
-notas.csv
-.calificacion-tmp/
-
-# Material privado de la profe (guía, solución y scripts): NO se sube al repo
-_docente/
-.verificacion-tmp/
+/.calificacion-tmp/
+/resultado.json
+/notas.csv

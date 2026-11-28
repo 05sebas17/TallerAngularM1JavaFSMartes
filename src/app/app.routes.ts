@@ -16,5 +16,14 @@ export const routes: Routes = [
       import('./pages/detalle-mascota/detalle-mascota').then((m) => m.DetalleMascota),
     title: 'Huella Amiga · Mascota',
   },
-  { path: '**', component: NoEncontrada, title: 'Huella Amiga · Página no encontrada' },
+
+{
+
+  path: 'mi-lista',
+
+  loadComponent: () => import('./pages/mi-lista/mi-lista').then((m) => m.MiLista),
+
+  title: 'Huella Amiga · Mi lista',
+},
+{ path: '**', component: NoEncontrada, title: 'Huella Amiga · Página no encontrada' },
 ];
