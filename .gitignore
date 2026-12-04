@@ -43,6 +43,15 @@ __screenshots__/
 .DS_Store
 Thumbs.db
 
-/.calificacion-tmp/
-/resultado.json
-/notas.csv
+# Taller calificable
+resultado.json
+notas.csv
+.calificacion-tmp/
+
+# Material privado de la profe (guía, solución y scripts): NO se sube al repo
+_docente/
+.verificacion-tmp/
+
+# Backend del módulo: se sube el .jar listo, no la carpeta de compilación
+backend/api-modulo1/target/
+backend/api-modulo1-codigo/api-modulo1/target/
