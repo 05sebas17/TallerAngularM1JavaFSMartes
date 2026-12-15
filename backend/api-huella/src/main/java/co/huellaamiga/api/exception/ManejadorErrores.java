@@ -3,6 +3,7 @@ package co.huellaamiga.api.exception;
 import java.util.Map;
 import java.util.NoSuchElementException;
 import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.ResponseStatus;
@@ -15,6 +16,11 @@ public class ManejadorErrores {
     @ResponseStatus(HttpStatus.NOT_FOUND)
     public Map<String, String> noEncontrado(NoSuchElementException error) {
         return Map.of("mensaje", error.getMessage());
+    }
+
+    @ExceptionHandler(NoAutenticadoException.class)
+    public ResponseEntity<Map<String, String>> noAutenticado(NoAutenticadoException error) {
+        return ResponseEntity.status(HttpStatus.UNAUTHORIZED).body(Map.of("mensaje", error.getMessage()));
     }
 
     @ExceptionHandler(IllegalArgumentException.class)

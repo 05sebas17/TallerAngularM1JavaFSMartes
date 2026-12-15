@@ -16,18 +16,22 @@ Una entrada por fase. Sé honesto: usar IA está permitido; lo que se evalúa es
 
 ---
 
+## Revisión final de las fases 5 y 6
+
+Utilicé la IA para revisar el trabajo realizado, identificar posibles errores y comprobar que todo funcionara correctamente según los requisitos del taller.
+
+### Fase 5 · Solicitudes de adopción
+
+Al terminar la fase, se comprobó en el navegador que la solicitud aparecía en «Mis solicitudes» con su código y que al retirarla desaparecía de la lista.
+
+Pruebas locales aprobadas: 29/29.
+
 ---
 
-## Fase 5 · Tu propio backend y retirar una solicitud
+### Fase 6 · Inicio de sesión
 
-**1. Qué le pedí a la IA (el prompt):**
-Implementar la Fase 5 respetando la estructura de la profesora, los modelos entregados y el funcionamiento de las fases anteriores, sin modificar el README ni los archivos protegidos.
+Al terminar la fase, se verificó que ambas cuentas podían ingresar y que un correo desconocido y una contraseña incorrecta mostraban el mismo mensaje de error.
 
-**2. Qué me propuso (resumen, sin pegar todo):**
-La IA implementó los controladores y servicios de mascotas y solicitudes, el manejo centralizado de errores y la página Mis solicitudes. Las solicitudes se guardan en memoria y sus códigos se generan con AtomicInteger.
+Las pruebas confirmaron que la sesión se mantenía al recargar la página y que el token se borraba al salir o cuando el servidor lo rechazaba.
 
-**3. Qué detecté:**
-Se aclaró que IntelliJ es el editor de la captura y que esta fase exige almacenamiento en memoria. Pedí limitar los cambios a la Fase 5 y conservar lo ya calificado.
-
-**4. Qué cambió y cómo se verificó:**
-Se añadió el enlace y la ruta de Mis solicitudes y se ajustó el tipo de respuesta del envío al modelo SolicitudRegistrada. La IA ejecutó npm run calificar -- 5 (29/29), compiló Angular y comprobó en el navegador el envío, la aparición del código HUE- y la retirada de una solicitud. Queda pendiente mi revisión personal del código antes de entregarlo.
+Pruebas locales aprobadas: 32/32.

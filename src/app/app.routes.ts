@@ -30,5 +30,10 @@ export const routes: Routes = [
   loadComponent: () => import('./pages/mis-solicitudes/mis-solicitudes').then((m) => m.MisSolicitudes),
   title: 'Mis solicitudes',
 },
+{
+  path: 'login',
+  loadComponent: () => import('./pages/login/login').then((m) => m.Login),
+  title: 'Ingresar',
+},
 { path: '**', component: NoEncontrada, title: 'Huella Amiga · Página no encontrada' },
 ];
